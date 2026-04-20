@@ -451,6 +451,6 @@ Free HTML CSS Template
             <p>Designed by <a href="https://www.tooplate.com" target="_blank" rel="nofollow noopener">Tooplate</a></p>
         </div>
     </footer>
-<script src="tooplate-eco-scripts.js"></script>
+<script src="{{ asset ('front/tooplate-eco-scripts.js') }}"></script>
 </body>
 </html>
